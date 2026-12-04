@@ -173,6 +173,7 @@ endmodule
 
 
 ## Simulation Results
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-03 at 2 03 45 PM" src="https://github.com/user-attachments/assets/5e097371-6b7e-4c43-8594-3e2b70c2c105" />
 
 
 
